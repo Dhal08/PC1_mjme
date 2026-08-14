@@ -1,0 +1,16 @@
+<!-- Aplicaciones web -->
+
+<productos>
+    <producto>
+        <id>101</id>
+        <marca>Nike</marca>
+        <categoria>Camisetas</categoria>
+        <Precio>199.00</Precio>
+    </producto>
+    <producto>
+        <id>102</id>
+        <marca>Adidas</marca>
+        <categoria>Sudaderas</categoria>
+        <precio>299.00</precio>
+    </producto>
+</productos>

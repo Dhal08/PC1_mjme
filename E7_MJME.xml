@@ -1,0 +1,8 @@
+<!-- Tipos de datos -->
+
+<usuario>
+    <id>1</id>
+    <nombre>Melany Mejía</nombre>
+    <email>Melany@gmail.com</email>
+    <activo>true</activo>
+</usuario>

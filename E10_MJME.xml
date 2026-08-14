@@ -1,0 +1,10 @@
+<!-- Elementos XML -->
+
+<ListaInvitación>
+    <familia>
+        <tia>
+            <nombre>Melany</nombre>
+            <nombre>Axel</nombre>
+        </tia>
+    </familia>
+</ListaInvitación>

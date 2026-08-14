@@ -1,0 +1,8 @@
+<!-- Esquema XML para librerias -->
+
+<categoria Nombre="Tecnología"> <!-- Elemento categoria con atributo nombre -->
+    <libro Titulo="Learning Amazon Web Services" 
+           Autor="Melany Mejía"> <!-- Elemento libro con atributos titulo y autor -->
+        <precio>20m USD</precio> <!-- Elemento precio como elemento indepen     diente dentro del libro -->
+    </libro>
+</categoria>
